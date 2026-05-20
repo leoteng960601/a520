@@ -1,0 +1,41 @@
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-container {
+    flex: 1;
+    margin-left: var(--sidebar-width);
+    display: flex;
+    flex-direction: column;
+}
+
+.content-area {
+    padding: 32px;
+    margin-top: var(--navbar-height);
+    min-height: calc(100vh - var(--navbar-height));
+    background: radial-gradient(circle at 50% -20%, #1e1b4b 0%, #0f172a 100%);
+}
+
+.placeholder-page {
+    padding: 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.placeholder-page h3 {
+    font-size: 24px;
+}
+
+.placeholder-page p {
+    color: var(--text-dim);
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        margin-left: 0;
+    }
+}
